@@ -1,0 +1,1547 @@
+{
+  "fetched_at": "2026-12-12T00:50:54.412Z",
+  "judged_at": "2026-12-12T00:52:19.861Z",
+  "model": "jev-1.14.0",
+  "items": [
+    {
+      "id": "29593",
+      "title": "Subsidio Distrital de Vivienda",
+      "meta": "ALCALDIA DE SANTIAGO DE CALI · 90 días. Este trámite está sujeto al presupuesto asignado y su disponibilidad en cada vigencia, así como la obtención del resultado de cruces con bases de datos internas y externas. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T29593",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Subsidio Distrital de Vivienda",
+        "entidad": "ALCALDIA DE SANTIAGO DE CALI",
+        "proposito": "Otorgar un aporte en dinero o en especie por una sola vez al beneficiario, sin cargo de restitución por parte de éste, el cual puede ser un complemento a) al Subsidio Familiar de Vivienda otorgado por el Gobierno Nacional; b) al esfuerzo propio, c) al subsidio de Cajas de Compensación Familiar; d) al ahorro programado en entidades financieras; e) a créditos bancarios o del Fondo Nacional de Ahorro o la entidad que haga sus veces, para facilitar la adquisición de vivienda nueva, usada, construcción en sitio propio, arrendamiento, mejoramiento de vivienda y legalización de títulos de una vivienda de interés prioritario y social siempre que el beneficiario cumpla con las condiciones establecidas por la ley.",
+        "resultado": "Asignacion al Subsidio Distrital de Vivienda"
+      },
+      "answers": {
+        "vivienda": 0.89,
+        "ayuda": 0.49,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "49621",
+      "title": "Subsidio de Vivienda Nueva",
+      "meta": "ALCALDIA MUNICIPAL DE ARAUCA · 6 meses · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T49621",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Subsidio de Vivienda Nueva",
+        "entidad": "ALCALDIA MUNICIPAL DE ARAUCA",
+        "proposito": "Facilitar las condiciones para que las familias con menores ingresos puedan acceder a una vivienda digna.",
+        "resultado": "Subsidio de vivienda nueva"
+      },
+      "answers": {
+        "vivienda": 0.9,
+        "ayuda": 0.67,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "45448",
+      "title": "Subsidios de vivienda de interés social y/o prioritario en cualquiera de sus modalidades",
+      "meta": "INSTITUTO DE VIVIENDA, GESTION URBANA Y RURAL DE YOPAL · 10 meses · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T45448",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Subsidios de vivienda de interés social y/o prioritario en cualquiera de sus modalidades",
+        "entidad": "INSTITUTO DE VIVIENDA, GESTION URBANA Y RURAL DE YOPAL",
+        "proposito": "Obtener un aporte representado en dinero o en especie para subsidio de vivienda de interés social y/o prioritario en las modalidades de vivienda nueva, construcción en sitio propio y/o lotes y mejoramientos de vivienda.",
+        "resultado": "Subsidios de vivienda de interés social y/o prioritario"
+      },
+      "answers": {
+        "vivienda": 0.88,
+        "ayuda": 0.51,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "84451",
+      "title": "Postulación a subsidios de vivienda",
+      "meta": "EMPRESA CONSTRUCTORA DE VIVIENDA DE TUNJA · 1 meses · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T84451",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Postulación a subsidios de vivienda",
+        "entidad": "EMPRESA CONSTRUCTORA DE VIVIENDA DE TUNJA",
+        "proposito": "Obtener aporte en dinero o en especie otorgado por una sola vez al beneficiario sin cargo de restitución por parte de este, el que constituye un complemento a su esfuerzo propio y/o al Subsidio Familiar de Vivienda.",
+        "resultado": "Postulacion de subsidio de vivienda"
+      },
+      "answers": {
+        "vivienda": 0.82,
+        "ayuda": 0.44,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "382",
+      "title": "Postulación y asignación del subsidio familiar de vivienda de interés social para áreas urbanas",
+      "meta": "MINISTERIO DE VIVIENDA, CIUDAD Y TERRITORIO · 6 meses · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T382",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Postulación y asignación del subsidio familiar de vivienda de interés social para áreas urbanas",
+        "entidad": "MINISTERIO DE VIVIENDA, CIUDAD Y TERRITORIO",
+        "proposito": "Obtener el aporte estatal en dinero o en especie entregado por una sola vez al hogar beneficiario, que no se reintegra y que constituye un complemento para facilitar la compra de vivienda nueva, construcción en sitio propio o mejoramiento de vivienda. NOTA: El subsidio familiar de vivienda de interés social urbana otorgado por el Fondo Nacional de Vivienda (FONVIVIENDA), con cargo a los recursos del presupuesto nacional, solo podrá aplicarse en soluciones de vivienda de interés social.",
+        "resultado": "Asignación del subsidio"
+      },
+      "answers": {
+        "vivienda": 0.9,
+        "ayuda": 0.55,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "74533",
+      "title": "Trámite para la asignación de subsidio de vivienda municipal para población en situación de desplazamiento FOVIS",
+      "meta": "FONDO DE VIVIENDA DE INTERÉS SOCIAL - SABANETA · 10 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T74533",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Trámite para la asignación de subsidio de vivienda municipal para población en situación de desplazamiento FOVIS",
+        "entidad": "FONDO DE VIVIENDA DE INTERÉS SOCIAL - SABANETA",
+        "proposito": "Acceder al subsidio municipal de vivienda para familias en condición de desplazados forzados y debidamente certificados como tal y que cuenten con la previa asignación del subsidio familiar de vivienda otorgado por la Nación (Ministerio de Vivienda, Ciudad y Territorio) a través del FOVIS",
+        "resultado": "Trámite para la asignación de subsidio de vivienda municipal para población en situación de desplazamiento"
+      },
+      "answers": {
+        "vivienda": 0.87,
+        "ayuda": 0.42,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "73947",
+      "title": "Postulación y asignación del subsidio familiar de vivienda de interés social para áreas urbanas FOVIS",
+      "meta": "FONDO DE VIVIENDA DE INTERÉS SOCIAL - SABANETA · 10 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T73947",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Postulación y asignación del subsidio familiar de vivienda de interés social para áreas urbanas FOVIS",
+        "entidad": "FONDO DE VIVIENDA DE INTERÉS SOCIAL - SABANETA",
+        "proposito": "Obtener el aporte estatal en dinero o en especie entregado por una sola vez al hogar beneficiario, que no se reintegra y que constituye un complemento para facilitar la compra de vivienda nueva, construcción en sitio propio o mejoramiento de vivienda. NOTA: El subsidio familiar de vivienda de interés social urbana otorgado por el FOVIS, con cargo a los recursos del presupuesto nacional, solo podrá aplicarse en soluciones de vivienda de interés social.",
+        "resultado": "Postulación y asignación del subsidio familiar de vivienda de interés social para áreas urbanas"
+      },
+      "answers": {
+        "vivienda": 0.9,
+        "ayuda": 0.5,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "21952",
+      "title": "Asignación de subsidio Distrital de vivienda modalidad de mejoramiento de vivienda",
+      "meta": "INSTITUTO SOCIAL DE VIVIENDA DE MEDELLIN · 6 meses · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T21952",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Asignación de subsidio Distrital de vivienda modalidad de mejoramiento de vivienda",
+        "entidad": "INSTITUTO SOCIAL DE VIVIENDA DE MEDELLIN",
+        "proposito": "Permite acceder al subsidio Distrital de vivienda modalidad de mejoramiento de vivienda, que corresponde a un aporte distrital en dinero o en\nespecie valorado en Salarios Mínimos Mensuales Legales Vigentes (SMMLV); con\ncargo al gasto público social no restituible, salvo disposiciones legales y\nreglamentarias.",
+        "resultado": "Asignación de subsidio Distrital para Mejoramiento de Vivienda"
+      },
+      "answers": {
+        "vivienda": 0.87,
+        "ayuda": 0.53,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "85874",
+      "title": "Asignación de Subsidio Distrital de Vivienda para OPV/JVC",
+      "meta": "INSTITUTO SOCIAL DE VIVIENDA DE MEDELLIN · 6 meses · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T85874",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Asignación de Subsidio Distrital de Vivienda para OPV/JVC",
+        "entidad": "INSTITUTO SOCIAL DE VIVIENDA DE MEDELLIN",
+        "proposito": "Busca entregar Subsidios de Vivienda a población de demanda organizada bajo la figura de Organizaciones Populares de Vivienda - OPV o Juntas de Vivienda comunitaria - JVC",
+        "resultado": "Resolución de asignación de subsidio"
+      },
+      "answers": {
+        "vivienda": 0.85,
+        "ayuda": 0.5,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "22264",
+      "title": "Asignación de subsidio Distrital para población de demanda libre",
+      "meta": "INSTITUTO SOCIAL DE VIVIENDA DE MEDELLIN · 6 meses · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T22264",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Asignación de subsidio Distrital para población de demanda libre",
+        "entidad": "INSTITUTO SOCIAL DE VIVIENDA DE MEDELLIN",
+        "proposito": "Acceder al subsidio Distrital  de vivienda a través de la postulación para hogares calificados bajo la modalidad de “demanda libre” mediante la estrategia denominada \"compra tu casa\".",
+        "resultado": "Asignación de subsidio Distrital para población de demanda libre"
+      },
+      "answers": {
+        "vivienda": 0.89,
+        "ayuda": 0.62,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "40443",
+      "title": "Subsidios para mejoramiento de vivienda",
+      "meta": "EMPRESA DE DESARROLLO URBANO DE BARRANCABERMEJA -EDUBA · 2 meses. este tiempo empieza a correr desde el momento de la Postulación, la cual se da tras convocatoria en perioodos determinados por la entidad · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T40443",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Subsidios para mejoramiento de vivienda",
+        "entidad": "EMPRESA DE DESARROLLO URBANO DE BARRANCABERMEJA -EDUBA",
+        "proposito": "Asignar a loos ciudadanos un subsidio de mejoramiento de vivienda para las zonas humedas (patio, baño y cocina) o estructurales",
+        "resultado": "Asignacion de subsidio para mejoramiento de vivienda"
+      },
+      "answers": {
+        "vivienda": 0.86,
+        "ayuda": 0.7,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "50251",
+      "title": "Subsidio de mejoramiento de vivienda",
+      "meta": "ALCALDIA MUNICIPAL DE ARAUCA · 6 meses · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T50251",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Subsidio de mejoramiento de vivienda",
+        "entidad": "ALCALDIA MUNICIPAL DE ARAUCA",
+        "proposito": "Mejorar las condiciones de habitabilidad de las familias que tienen una vivienda precaria.",
+        "resultado": "Subsidio de mejoramiento de vivienda"
+      },
+      "answers": {
+        "vivienda": 0.86,
+        "ayuda": 0.7,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "89072",
+      "title": "Entrega de ayuda humanitaria a las víctimas de hechos victimizantes diferentes a desplazamiento forzado",
+      "meta": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCION Y REPARACION INTEGRAL A LAS VICTIMAS · 60 días. En los casos en los que se requiera información adicional por parte del beneficiario los tiempos pueden superar los 60 días. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T89072",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Entrega de ayuda humanitaria a las víctimas de hechos victimizantes diferentes a desplazamiento forzado",
+        "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCION Y REPARACION INTEGRAL A LAS VICTIMAS",
+        "proposito": "Realizar la entrega de la ayuda humanitaria por afectación, a las víctimas de hechos victimizantes diferentes al desplazamiento forzado incluidos en el Registro Único de Víctimas – RUV-, la cual se hará de acuerdo con las necesidades que guarden relación con el hecho victimizante dependiendo de la afectación sufrida y previo el cumplimiento de los requisitos establecidos en la Resolución 01507 del 10 de julio de 2025 que reglamenta su entrega.",
+        "resultado": "Entrega de la ayuda humanitaria"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.9,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "52156",
+      "title": "Ayuda Humanitaria Inmediata",
+      "meta": "ALCALDIA DE BUCARAMANGA · 5 días · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T52156",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Ayuda Humanitaria Inmediata",
+        "entidad": "ALCALDIA DE BUCARAMANGA",
+        "proposito": "Garantizar la ayuda humanitaria inmediata a la población víctima del conflicto interno armado en Colombia de acuerdo a lo establecido en la Ley 1448 de 2011.",
+        "resultado": "Titulo valor (cheque) a la persona victima"
+      },
+      "answers": {
+        "vivienda": 0.04,
+        "ayuda": 0.73,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "86090",
+      "title": "Ayuda humanitaria inmediata Jamundí",
+      "meta": "ALCALDÍA DE JAMUNDÍ · 1 días. El resultado es inmediato una vez declaré ante el Ministerio Público y cumpla con los requisitos establecidos por la ley. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T86090",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Ayuda humanitaria inmediata Jamundí",
+        "entidad": "ALCALDÍA DE JAMUNDÍ",
+        "proposito": "Garantizar la atención humanitaria de inmediatez para los hechos victimizantes de desplazamiento forzado y la ayuda humanitaria de inmediatez para los hechos diferentes al del desplazamiento forzado.",
+        "resultado": "Ayuda y atención humanitaria de inmediatez"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.8,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "14010",
+      "title": "Apoyo a programas de atención social y humanitaria",
+      "meta": "DEFENSA CIVIL COLOMBIANA · 1 meses. Según tiempo de respuesta y capacidad operativa de la seccional. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T14010",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Apoyo a programas de atención social y humanitaria",
+        "entidad": "DEFENSA CIVIL COLOMBIANA",
+        "proposito": "Desarrollar actividades para ayudar a la población victima de desastre, violencia o en condiciones de desplazamiento en apoyo a los programas públicos o privados dirigidos al restablecimiento de los derechos de la población vulnerada",
+        "resultado": "Atención a la población en condiciones de desplazamiento o vulnerabilidad"
+      },
+      "answers": {
+        "vivienda": 0.11,
+        "ayuda": 0.68,
+        "documento": 0.03
+      }
+    },
+    {
+      "id": "69968",
+      "title": "Centros integrarte - atención externa",
+      "meta": "SECRETARIA DISTRITAL DE INTEGRACION SOCIAL · 24 meses. No hay un tiempo establecido dado que el ingreso se da según la disponibilidad de cupos y al cumplimiento de criterios de priorización. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T69968",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Centros integrarte - atención externa",
+        "entidad": "SECRETARIA DISTRITAL DE INTEGRACION SOCIAL",
+        "proposito": "Brindar atención integral oportuna y con calidad a las personas que tengan entre 18 años  y 59 años y 11 meses de edad, con discapacidad intelectual o multiple asociada a intelectual, que requieran un sistema de apoyo intermitente, limitado,  extenso o generalizado, implementando acciones para favorecer su funcionamiento, desarrollando habilidades y capacidades básicas que promuevan el máximo nivel de autonomía para la realización de actividades, la toma de decisiones y la inclusión efectiva en los diferentes contextos.",
+        "resultado": "Respuesta por escrito frente al cumplimiento o no de criterios de población objetivo.  En caso positivo  se informa que ingresa a la lista de espera, dada la alta demanda y la baja rotación en el servicio."
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.12,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "88126",
+      "title": "Atención y asistencia a hogares o personas en emergencia social",
+      "meta": "SECRETARIA DISTRITAL DE INTEGRACION SOCIAL · Inmediata · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T88126",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Atención y asistencia a hogares o personas en emergencia social",
+        "entidad": "SECRETARIA DISTRITAL DE INTEGRACION SOCIAL",
+        "proposito": "Atender a personas, hogares o familias que tienen dificultad para enfrentar situaciones sociales inesperadas o transitorias que disminuyen su capacidad de respuesta y que se configuran una emergencia social, mediante beneficios como auxilio funerario, bono de alimentos, alojamiento transitorio, pasaje terrestre y kit de aseo, vestuario y calzado.",
+        "resultado": "Ayuda humanitaria de emergencia"
+      },
+      "answers": {
+        "vivienda": 0.05,
+        "ayuda": 0.94,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "46677",
+      "title": "Atención inmediata para población victima del conflicto armado",
+      "meta": "ALCALDIA DE MEDELLIN · 3 días. La entrega de la Atención Humanitaria inmediata, se realiza de manera posterior a la realización de diagnostico base , el cual establece cumplimiento de requisitos de entrega y las condiciones de vulnerabilidad del hogar solicitante de la ayuda. La entrega de la ayuda se realiza de manera inmediata o mediante programación la cual establece como plazo máximo de entrega 3 días hábiles siguientes a la aplicación del diagnostico base. La entrega programada se lleva a cabo en casos excepcionales · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T46677",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Atención inmediata para población victima del conflicto armado",
+        "entidad": "ALCALDIA DE MEDELLIN",
+        "proposito": "Brindar al ciudadano que recién llega desplazado a la ciudad de Medellín, según su grado de vulnerabilidad, conjunto de acciones encaminadas a socorrer, asistir, proteger y restablecer los derechos vulnerados (asistencia alimentaria, artículos de aseo, hábitat y cocina, subsidio para arrendamiento o albergue temporal) a partir de la ocurrencia del hecho/os victimizante/s y cuya competencia territorial es del Municipio receptor en primera instancia, desde el momento en que se presenta la declaración y hasta el momento en que se decide la solicitud de inscripción en el Registro Único de Víctimas (RUV) por parte de la Unidad para la Atención y Reparación Integral a las Víctimas (UARIV).",
+        "resultado": "Entrega de Atencion Humanitaria Inmediata"
+      },
+      "answers": {
+        "vivienda": 0.31,
+        "ayuda": 0.93,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "84844",
+      "title": "Asistencia técnica y atención Humanitaria",
+      "meta": "ALCALDÍA DE PUERTO LEGUÍZAMO · Inmediata · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T84844",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Asistencia técnica y atención Humanitaria",
+        "entidad": "ALCALDÍA DE PUERTO LEGUÍZAMO",
+        "proposito": "Generar la atención a personas víctimas de violencia por causa del conflicto armado",
+        "resultado": "Atención humanitaria"
+      },
+      "answers": {
+        "vivienda": 0.06,
+        "ayuda": 0.74,
+        "documento": 0.04
+      }
+    },
+    {
+      "id": "70172",
+      "title": "Acoger al desmovilizado individual o sometido individual y su grupo familiar",
+      "meta": "MINISTERIO DE DEFENSA NACIONAL · 1 días. Desde el momento en que la persona y su grupo familiar se presentan ante las autoridades competentes, la ayuda es inmediata y se otorga desde su presentación (primer día) hasta la finalización (90 días) del proceso. Excepcionalmente esta ayuda podrá extenderse más noventa (90 días), dependiendo de las circunstancias especiales o novedades que se presenten en cada persona. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T70172",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Acoger al desmovilizado individual o sometido individual y su grupo familiar",
+        "entidad": "MINISTERIO DE DEFENSA NACIONAL",
+        "proposito": "Recepcionar el personal que se presentó de los  GAOML o GAOs que manifestaron voluntariamente acogerse al programa  de desmovilización individual o sometimiento individual a la justicia una vez las unidades militares o policiales envíen la documentación correspondiente para iniciar el proceso de la ruta de tránsito a la legalidad y ubicarlos en los hogares de paz brindado alimentación,  alojamiento, bono para ropa, transporte, atención en salud, atención psicosocial.",
+        "resultado": "Acoger al desmovilizado individual o sometido individual y su grupo familiar"
+      },
+      "answers": {
+        "vivienda": 0.09,
+        "ayuda": 0.87,
+        "documento": 0.03
+      }
+    },
+    {
+      "id": "39804",
+      "title": "Autorización para pago subsidio a personas que han sido damnificados de cualquier tipo de desastres.",
+      "meta": "ALCALDÍA DE BUCARAMANGA · 7 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T39804",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Autorización para pago subsidio a personas que han sido damnificados de cualquier tipo de desastres.",
+        "entidad": "ALCALDÍA DE BUCARAMANGA",
+        "proposito": "Brindar ayuda post-desastre a familias afectadas, con el fin de recuperar las condiciones económicas, bajo criterios de seguridad y desarrollo sostenible, evitando reproducir situaciones de riesgo y generando mejores condiciones de vida.",
+        "resultado": "Subsidio de arriendo"
+      },
+      "answers": {
+        "vivienda": 0.34,
+        "ayuda": 0.89,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "26205",
+      "title": "Exención del impuesto de industria y comercio",
+      "meta": "ALCALDIA DE ITAGÜI · 90 días · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T26205",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Exención del impuesto de industria y comercio",
+        "entidad": "ALCALDIA DE ITAGÜI",
+        "proposito": "Obtener la exoneración de una parte o de la totalidad del pago del impuesto de industria y comercio para aquellas personas naturales o jurídicas que ejerzan determinadas actividades industriales, comerciales o de servicios en las respectivas jurisdicciones municipales.",
+        "resultado": "Exoneración del pago de industria y comercio"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.04,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "7484",
+      "title": "Exención del impuesto predial unificado",
+      "meta": "ALCALDÍA DE PUEBLO NUEVO · 5 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T7484",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Exención del impuesto predial unificado",
+        "entidad": "ALCALDÍA DE PUEBLO NUEVO",
+        "proposito": "Exoneración total de la obligación que tienen las personas naturales y jurídicas propietarias o poseedoras de predios, de conformidad con la causal determinada por las respectivas jurisdicciones territoriales.",
+        "resultado": "Exención del pago de impuesto predial unificado"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.05,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "16856",
+      "title": "Exención del impuesto predial unificado",
+      "meta": "ALCALDÍA DE SANTAFE DE ANTIOQUIA · 15 días. El reconocimiento del beneficio consagrado en materia de impuesto Predial Unificado, regirá a partir del primero (1°) de enero del año siguiente a la presentación de la solicitud con el cumplimiento de los requisitos exigidos · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T16856",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Exención del impuesto predial unificado",
+        "entidad": "ALCALDÍA DE SANTAFE DE ANTIOQUIA",
+        "proposito": "Exoneración total de la obligación que tienen las personas naturales y jurídicas propietarias o poseedoras de predios, de conformidad con la causal determinada por las respectivas jurisdicciones territoriales.",
+        "resultado": "Exención del pago de impuesto predial unificado"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.05,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "82112",
+      "title": "Exención del impuesto predial unificado",
+      "meta": "ALCALDÍA DE BURITICÁ · 15 días. El reconocimiento del beneficio consagrado en materia de impuesto Predial Unificado, regirá a partir del primero (1°) de enero del año siguiente a la presentación de la solicitud con el cumplimiento de los requisitos exigidos · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T82112",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Exención del impuesto predial unificado",
+        "entidad": "ALCALDÍA DE BURITICÁ",
+        "proposito": "Exoneración total de la obligación que tienen las personas naturales y jurídicas propietarias o poseedoras de predios, de conformidad con la causal determinada por las respectivas jurisdicciones territoriales.",
+        "resultado": "Exención del pago de impuesto predial unificado"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.05,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "34666",
+      "title": "Exención del impuesto de industria y comercio",
+      "meta": "ALCALDÍA DE TUMACO · 15 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T34666",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Exención del impuesto de industria y comercio",
+        "entidad": "ALCALDÍA DE TUMACO",
+        "proposito": "Obtener la exoneración de una parte o de la totalidad del pago del impuesto de industria y comercio para aquellas personas naturales o jurídicas que ejerzan determinadas actividades industriales, comerciales o de servicios en las respectivas jurisdicciones municipales.",
+        "resultado": "Exoneración del pago de industria y comercio"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.04,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "1693",
+      "title": "Exención del impuesto de industria y comercio",
+      "meta": "ALCALDÍA DE BITUIMA · Inmediata · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T1693",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Exención del impuesto de industria y comercio",
+        "entidad": "ALCALDÍA DE BITUIMA",
+        "proposito": "Obtener la exoneración de una parte o de la totalidad del pago del impuesto de industria y comercio para aquellas personas naturales o jurídicas que ejerzan determinadas actividades industriales, comerciales o de servicios en las respectivas jurisdicciones municipales.",
+        "resultado": "Exoneración del pago de industria y comercio"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.04,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "942",
+      "title": "Crédito con recursos del Fondo para Financiamiento del Sector Agropecuario (FINAGRO), mediano o gran productor agropecuario",
+      "meta": "BANCO AGRARIO DE COLOMBIA S.A. · 44 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T942",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Crédito con recursos del Fondo para Financiamiento del Sector Agropecuario (FINAGRO), mediano o gran productor agropecuario",
+        "entidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+        "proposito": "Acceder a un crédito de condiciones favorables para la financiación de proyectos agropecuarios. Aplica para productores diferentes a pequeños, según lo definido por Finagro dependiendo del nivel de activos fijos que tenga el cliente.",
+        "resultado": "Crédito con recursos del Fondo para Financiamiento del Sector Agropecuario (FINAGRO), otro productor agropecuario"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.16,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "91",
+      "title": "Crédito para pequeño productor agropecuario y mujer rural de bajos ingresos",
+      "meta": "BANCO AGRARIO DE COLOMBIA S.A. · 28 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T91",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Crédito para pequeño productor agropecuario y mujer rural de bajos ingresos",
+        "entidad": "BANCO AGRARIO DE COLOMBIA S.A.",
+        "proposito": "Acceder a un crédito de condiciones favorables, para la financiación de proyectos agropecuarios.",
+        "resultado": "Crédito para pequeño productor agropecuario y mujer rural de bajos ingresos"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.49,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "703",
+      "title": "Cédula de Extranjería",
+      "meta": "UNIDAD ADMINISTRATIVA ESPECIAL MIGRACION COLOMBIA · 10 días. A partir de la fecha de pago por los derechos del trámite. Este término podrá variar dependiendo de la ubicación geográfica, las condiciones de acceso y desplazamiento del lugar de entrega. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T703",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Cédula de Extranjería",
+        "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL MIGRACION COLOMBIA",
+        "proposito": "Obtener la Cédula de Extranjería, documento de identificación expedido por Migración Colombia a los extranjeros titulares de una visa superior a tres (3) meses y a sus beneficiarios con base en el registro de extranjeros.",
+        "resultado": "Cédula de Extranjería"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.02,
+        "documento": 0.11
+      }
+    },
+    {
+      "id": "44",
+      "title": "Duplicado de la cédula de ciudadanía",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 35 días. Entre 35 y 45 días hábiles, tiempo en que se demora la producción del documento. Los trámites de los consulados que se realicen en papel pueden tardar de 4 a 6 meses. Adicionalmente se debe agregar el tiempo del envío postal (para los trámites de consultados el tiempo de envío desde la cancillería). · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T44",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Duplicado de la cédula de ciudadanía",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "Obtener el duplicado de la cédula de ciudadanía \"amarilla con  hologramas\", en caso de necesidad de actualización del documento o por robo, deterioro o pérdida.",
+        "resultado": "Cédula de ciudadanía"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.96
+      }
+    },
+    {
+      "id": "80167",
+      "title": "Cédula de ciudadanía digital",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 35 días. Los tiempos del envío postal varían de acuerdo con el lugar de destino; para los trámites solicitados en consulados se debe adicionar el tiempo del envío postal desde al cancillería al país de destino. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T80167",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Cédula de ciudadanía digital",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "Obtener la cédula de ciudadanía digital en sus dos formatos: físico (elaborado en policarbonato) y digital, el cual puede activar y visualizar a través de una aplicación móvil en su celular (APP exclusiva de la Registraduría). Este documento en formato digital le permitirá identificarse en ambientes web, accediendo a diversos servicios y trámites dispuestos por entidades públicas y privadas, a través de plataformas virtuales.",
+        "resultado": "Cédula de ciudadanía digital"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.2
+      }
+    },
+    {
+      "id": "60",
+      "title": "Rectificación de la cédula de ciudadanía",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 35 días. Entre 35 y 65 días hábiles, tiempo en que se demora la producción del documento. Los trámites de los consulados que se realicen en papel pueden tardar de 2 a 3 meses. Adicionalmente se debe agregar el tiempo del envío postal (para los trámites de consultados el tiempo de envío desde la cancillería). · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T60",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Rectificación de la cédula de ciudadanía",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "La rectificación de la cédula de ciudadanía amarilla con hologramas, procede cuando se presenta una modificación en algún dato biográfico como el cambio de nombre o apellido, fecha de nacimiento, suspensión de la partícula \"de\" en el caso de las mujeres casadas o por cambio de sexo.",
+        "resultado": "Rectificación de la cédula de ciudadanía"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.07
+      }
+    },
+    {
+      "id": "68848",
+      "title": "Historia clínica",
+      "meta": "RED DE SALUD DEL ORIENTE · 14 días. Para los casos de solicitud de historia clínica a partir de la vigencia 2014 a la fecha, la entrega se realiza antes del tiempo establecido. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T68848",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Historia clínica",
+        "entidad": "RED DE SALUD DEL ORIENTE",
+        "proposito": "Obtener la historia clínica en la que se registra cronológicamente: \n1. Las condiciones de salud del paciente o familia. \n2. Los actos médicos (consejos a pacientes para mejoría de salud, diagnósticos y tratamiento de enfermedades). \n3. Demás procedimientos ejecutados por el equipo de salud que intervienen en la atención.",
+        "resultado": "Copia de la historia clínica"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "39",
+      "title": "Duplicado de la tarjeta de identidad",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 30 días. Entre 30 y 45 días hábiles en las oficinas donde la incorporación de la información se realiza en forma digital. En los consulados, el tiempo promedio será entre 2 y 3 meses cuando se tramite de forma manual, adicionando el tiempo que tarda el envío desde cancillería a cada consulado una vez reciba los documentos. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T39",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Duplicado de la tarjeta de identidad",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "Obtener el duplicado de la Tarjeta de Identidad azul biométrica, en caso de actualización, robo, deterioro o pérdida.",
+        "resultado": "Tarjeta de identidad"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.95
+      }
+    },
+    {
+      "id": "48891",
+      "title": "Rectificación de la Tarjeta de identidad",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 35 días. Entre 35 y 65 días hábiles en la registradurías del país. En los consulados, el tiempo promedio será entre 2 y 3 meses, adicionando el tiempo que tarda el envío desde cancillería a cada consulado una vez reciba los documentos. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T48891",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Rectificación de la Tarjeta de identidad",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "Modificación de la tarjeta de identidad, por cambio de nombres o apellidos, fecha de nacimiento,  y/o por modificaciones en el documento base (Registro Civil de Nacimiento).",
+        "resultado": "Tarjeta  de identidad"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.11
+      }
+    },
+    {
+      "id": "236",
+      "title": "Duplicado de tarjeta de conducta por pérdida o deterioro",
+      "meta": "ARMADA NACIONAL · 8 días. Recuerde que el personal que radique su trámite en la sede central de la Dirección de Incorporación Naval en la ciudad de Bogotá, el trámite demora 8 días hábiles.\nSi usted se encuentra fuera de la ciudad su trámite demora 15 días hábiles. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T236",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Duplicado de tarjeta de conducta por pérdida o deterioro",
+        "entidad": "ARMADA NACIONAL",
+        "proposito": "Obtener el duplicado o renovación de la tarjeta de conducta, por la prestación del servicio militar voluntario, en la Armada Nacional, por pérdida, deterioro y/o actualización de datos personales.",
+        "resultado": "Duplicado de tarjeta de conducta"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.18
+      }
+    },
+    {
+      "id": "62",
+      "title": "Renovación de la cédula de ciudadanía",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 45 días. Entre 30 y 45 días hábiles, tiempo en que se demora la producción y envío del documento, según el lugar de solicitud. Para los trámites solicitados en consulados se debe adicionar el tiempo del envío postal desde la cancillería. Los trámites de los consulados que se realicen en papel pueden tardar de 4 a 6 meses. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T62",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Renovación de la cédula de ciudadanía",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "Cambiar la cédula de ciudadanía blanca o café laminada expedida antes del año 2000, por la cédula amarilla con hologramas basada en el sistema de identificación automatizada de huellas dactilares. \nNota: Los documentos en formatos antiguos ya no tienen validez para identificarse.",
+        "resultado": "Renovación cédula de ciudadanía"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.13
+      }
+    },
+    {
+      "id": "483",
+      "title": "Cédula militar para oficiales profesionales de la reserva",
+      "meta": "EJERCITO NACIONAL DE COLOMBIA 1 · 5 días · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T483",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Cédula militar para oficiales profesionales de la reserva",
+        "entidad": "EJERCITO NACIONAL DE COLOMBIA 1",
+        "proposito": "Obtener la cédula militar ya sea original o duplicado, para oficiales profesionales universitarios que  se hayan realizado curso de Oficial de la reserva en una unidad militar.",
+        "resultado": "Cédula Militar para Oficiales profesionales de la reserva"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.43
+      }
+    },
+    {
+      "id": "61893",
+      "title": "Duplicado de la tarjeta de registro de maquinaria agrícola industrial y de construcción autopropulsada",
+      "meta": "INSTITUTO DEPARTAMENTAL DE TRANSITO DEL QUINDIO · 1 días. El tiempo varia mínimo de 2 horas a 1 día hábil. Teniendo en cuenta posibles fallas en el sistema y demoras en el cargue de la información. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T61893",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Duplicado de la tarjeta de registro de maquinaria agrícola industrial y de construcción autopropulsada",
+        "entidad": "INSTITUTO DEPARTAMENTAL DE TRANSITO DEL QUINDIO",
+        "proposito": "Obtener copia de la tarjeta de registro, expedida en caso de pérdida, hurto o deterioro, la cual identifica a maquinaria agrícola industrial y de construcción autopropulsada, acredita su propiedad e identifica a su propietario y lo autoriza para circular por las vías públicas y por las privadas abiertas al público.",
+        "resultado": "Duplicado de la tarjeta de registro"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.02,
+        "documento": 0.05
+      }
+    },
+    {
+      "id": "47",
+      "title": "Certificaciones de Nacionalidad y Certificaciones de Nacionalidad  y Certificaciones excepcionales de información ciudadana no sujeta a reserva legal",
+      "meta": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL · 10 días. El certificado de nacionalidad y de señales particulares con autenticación biométrica y firma digital se entrega en 30 minutos al correo indicado. Los demás certificado se expiden y se remiten al correo electrónico en un término que oscila entre cinco (5) y diez (10) días hábiles. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T47",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Certificaciones de Nacionalidad y Certificaciones de Nacionalidad  y Certificaciones excepcionales de información ciudadana no sujeta a reserva legal",
+        "entidad": "REGISTRADURIA NACIONAL DEL ESTADO CIVIL",
+        "proposito": "Obtener Certificado de Nacionalidad o Certificado Excepcional de información de la cédula de ciudadanía  que esté  contenida  en el Archivo Nacional de Identificación,  tales como: i) Estado de cédula (vigente, cancelada por muerte o con pérdida de derechos políticos, entre otras novedades); ii) Documento base con el cual se ceduló por primera vez; iii) Cédula electoral antigua ( documentos expedidos desde febrero de 1935  hasta noviembre de 1952); iv) señales  particulares, cambios de datos biográficos;  v) Cuando no ha sido cedulado; vi) doble cedulación;  vii) Colombiano de oro",
+        "resultado": "Certificado  de vigencia u otras certificaciones"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.02,
+        "documento": 0.07
+      }
+    },
+    {
+      "id": "1223",
+      "title": "Inscripción en el Registro Único de Víctimas",
+      "meta": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCION Y REPARACION INTEGRAL A LAS VICTIMAS · 60 días. Este tiempo es el que se contempla en condiciones ideales de gestión de la información por parte de la unidad para este trámite y de datos e información aportada por la víctima. · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T1223",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Inscripción en el Registro Único de Víctimas",
+        "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCION Y REPARACION INTEGRAL A LAS VICTIMAS",
+        "proposito": "Solicitar la inscripción en el Registro Único de Víctimas (RUV) de quienes se consideran víctimas, en la medida en que hayan sufrido un daño individual o colectivamente, por hechos ocurridos a partir del 1º de enero de 1985, como consecuencia de infracciones al Derecho Internacional Humanitario o de violaciones graves y manifiestas a las normas internacionales de Derechos Humanos, ocurridas con ocasión del conflicto armado interno o bajo circunstancias que guarden relación cercana y suficiente con el mismo.\t\t\n\nSi la persona se encuentra en el RUV puede solicitar actualización de la información de su registro o núcleo familiar, estas solicitudes serán verificadas y analizadas en el Sistema de Información mediante los lineamientos establecidos para ello por la entidad.",
+        "resultado": "Inscripción en el Registro Único de Víctimas"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.07,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "87570",
+      "title": "Registro de victimas del conflicto armado",
+      "meta": "ALCALDIA DE RICAURTE - NARIÑO · 1 meses. depende de cada caso · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T87570",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de victimas del conflicto armado",
+        "entidad": "ALCALDIA DE RICAURTE - NARIÑO",
+        "proposito": "Registrar a la población victima de conflicto armado al RUV",
+        "resultado": "Resolución"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.08,
+        "documento": 0.03
+      }
+    },
+    {
+      "id": "75815",
+      "title": "Certificación de Víctima",
+      "meta": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCION Y REPARACION INTEGRAL A LAS VICTIMAS · Inmediata · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T75815",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Certificación de Víctima",
+        "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCION Y REPARACION INTEGRAL A LAS VICTIMAS",
+        "proposito": "Garantía por escrito del estado de inclusión o no inclusión, del Registro Único de Víctimas de la Unidad para la Atención y Reparación Integral de Víctimas, generado de manera individual",
+        "resultado": "Documento con el estado de inclusión o no inclusión, del Registro Único de Víctimas de la Unidad para la Atención y Reparación Integral de Víctimas"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.04,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "82507",
+      "title": "Declaración de víctima del conflicto armado",
+      "meta": "PERSONERÍA DE VENTAQUEMADA · Inmediata · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T82507",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Declaración de víctima del conflicto armado",
+        "entidad": "PERSONERÍA DE VENTAQUEMADA",
+        "proposito": "Presentar declaración de las circunstancias de tiempo, modo y lugar, que enmarcaron el hecho victimizante y que sustentan la condición de víctimas del conflicto armado, en el evento de fuerza mayor que haya impedido a la víctima presentar la solicitud de registro en el término establecido en los artículos 155 de la ley 1488 de 2011 y 28 del Decreto 4800 de 2011.",
+        "resultado": "Constancia del diligenciamiento del formato único de declaración para la solicitud de inscripción en el registro único de víctimas"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.08,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "82506",
+      "title": "Declaración de víctima del conflicto armado",
+      "meta": "PERSONERÍA DE PAEZ -- PÁEZ, BOYACÁ · Inmediata · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T82506",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Declaración de víctima del conflicto armado",
+        "entidad": "PERSONERÍA DE PAEZ -- PÁEZ, BOYACÁ",
+        "proposito": "Presentar declaración de las circunstancias de tiempo, modo y lugar, que enmarcaron el hecho victimizante y que sustentan la condición de víctimas del conflicto armado, en el evento de fuerza mayor que haya impedido a la víctima presentar la solicitud de registro en el término establecido en los artículos 155 de la ley 1488 de 2011 y 28 del Decreto 4800 de 2011.",
+        "resultado": "Constancia del diligenciamiento del formato único de declaración para la solicitud de inscripción en el registro único de víctimas"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.08,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "87795",
+      "title": "Declaración de víctima del conflicto armado",
+      "meta": "ALCALDIA DE MAPIRIPAN · 1 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T87795",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Declaración de víctima del conflicto armado",
+        "entidad": "ALCALDIA DE MAPIRIPAN",
+        "proposito": "Presentar declaración de las circunstancias de tiempo, modo y lugar, que enmarcaron el hecho victimizante y que sustentan la condición de víctimas del conflicto armado, en el evento de fuerza mayor que haya impedido a la víctima presentar la solicitud de registro en el término establecido en los artículos 155 de la ley 1488 de 2011 y 28 del Decreto 4800 de 2011.",
+        "resultado": "Constancia del diligenciamiento del formato único de declaración para la solicitud de inscripción en el registro único de víctimas"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.07,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "77101",
+      "title": "Declaración de víctima del conflicto armado",
+      "meta": "PERSONERÍA DE IMUES · 1 días. Las declaraciones son recepcionadas por la personería en el momento en que una persona lo solicite, pero se debe tener en cuenta que las declaraciones deben ser presentadas antes de cumplir 4 años de ocurrido el hecho victimizante, el tiempo de respuesta en que tarda la Unida de Victimas para notificar el resultado de la declaración son 90 días. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T77101",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Declaración de víctima del conflicto armado",
+        "entidad": "PERSONERÍA DE IMUES",
+        "proposito": "Presentar declaración de las circunstancias de tiempo, modo y lugar, que enmarcaron el hecho victimizante y que sustentan la condición de víctimas del conflicto armado, en el evento de fuerza mayor que haya impedido a la víctima presentar la solicitud de registro en el término establecido en los artículos 155 de la ley 1488 de 2011 y 28 del Decreto 4800 de 2011.",
+        "resultado": "Constancia del diligenciamiento del formato único de declaración para la solicitud de inscripción en el registro único de víctimas"
+      },
+      "answers": {
+        "vivienda": 0.03,
+        "ayuda": 0.08,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "83583",
+      "title": "Procedimiento y mecanismos técnicos y operativos de reconocimiento y entrega de la atención humanitaria de emergencia y transición a víctimas de desplazamiento forzado",
+      "meta": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCIÓN Y REPARACIÓN INTEGRAL A LAS VÍCTIMAS · 15 días. Si no se cuenta con información se debe adelantar entrevista de caracterización y la respuesta de la solicitud puede extenderse hasta 60 días hábiles · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T83583",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Procedimiento y mecanismos técnicos y operativos de reconocimiento y entrega de la atención humanitaria de emergencia y transición a víctimas de desplazamiento forzado",
+        "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL PARA LA ATENCIÓN Y REPARACIÓN INTEGRAL A LAS VÍCTIMAS",
+        "proposito": "Entrega de atención humanitaria de emergencia y transición a hogares víctimas de desplazamiento forzado, incluidos en el Registro Único de Víctimas – RUV, de acuerdo con el resultado del procedimiento de identificación de carencias en los componentes de alojamiento y alimentación del derecho a la subsistencia mínima.",
+        "resultado": "Procedimiento y mecanismos técnicos y operativos de reconocimiento y entrega de la atención humanitaria de emergencia y transición a víctimas de desplazamiento forzado"
+      },
+      "answers": {
+        "vivienda": 0.28,
+        "ayuda": 0.84,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "31339",
+      "title": "Inscripción aspirantes a programas de pregrados",
+      "meta": "ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA · 2 meses. Este tiempo puede variar de acuerdo con lo establecido en el calendario acadèmico. · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T31339",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Inscripción aspirantes a programas de pregrados",
+        "entidad": "ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA",
+        "proposito": "Postularse como aspirante para ingresar a los programas de pregrado, que lo formará como profesional capaz de ejercer actividades acordes a su propósito de vida, y que en un futuro contribuya en el desarrollo regional y social.",
+        "resultado": "Listado de resultados de admitidos, opcionados o no admitidos"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "31337",
+      "title": "Inscripción aspirantes a programas de posgrados",
+      "meta": "ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA · 2 meses. Este tiempo puede variar de acuerdo con lo establecido en el calendario académico. · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T31337",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Inscripción aspirantes a programas de posgrados",
+        "entidad": "ESCUELA SUPERIOR DE ADMINISTRACION PUBLICA",
+        "proposito": "Postularse como aspirante para ingresar a programas académicos como especializaciones, maestrías, doctorados y post-doctorados.",
+        "resultado": "Listado de resultados de admitidos o no admitidos"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "86547",
+      "title": "Inhumación de cadáveres, restos o cenizas en bóvedas osarios y cenizarios propiedad del Distrito",
+      "meta": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS · 10 días · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T86547",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Inhumación de cadáveres, restos o cenizas en bóvedas osarios y cenizarios propiedad del Distrito",
+        "entidad": "UNIDAD ADMINISTRATIVA ESPECIAL DE SERVICIOS PUBLICOS",
+        "proposito": "Arrendamiento de bóvedas, osarios o cenizarios propiedad del Distrito para inhumación de cadáveres, restos o cenizas de adultos y párvulos.",
+        "resultado": "Arrendamiento y subsidio de arrendamiento de bóvedas, osarios o cenizarios propiedad del Distrito"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.23,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "7920",
+      "title": "Impuesto de delineación urbana",
+      "meta": "SECRETARIA DE HACIENDA DE BOGOTA · 1 días · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T7920",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Impuesto de delineación urbana",
+        "entidad": "SECRETARIA DE HACIENDA DE BOGOTA",
+        "proposito": "Declaración y pago que se realiza cuando existe una construcción nueva o refacción de las existentes.",
+        "resultado": "Pago de impuesto de delineación urbana"
+      },
+      "answers": {
+        "vivienda": 0.25,
+        "ayuda": 0.02,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "85949",
+      "title": "Legalización urbanística de asentamientos humanos",
+      "meta": "ALCALDÍA DE CHIPATÁ · 45 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T85949",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Legalización urbanística de asentamientos humanos",
+        "entidad": "ALCALDÍA DE CHIPATÁ",
+        "proposito": "Reconocimiento de la existencia de los asentamientos humanos constituidos por viviendas , con el fin de aprobar los planos urbanísticos y expedir la reglamentación urbanística. La legalización de los asentamientos implica la incorporación al perímetro urbano y de servicios, cuando a ello hubiere lugar y la regularización urbanística del asentamiento humano, sin contemplar la legalización de los derechos de propiedad en favor de eventuales poseedores.",
+        "resultado": "Legalización del asentamiento humano"
+      },
+      "answers": {
+        "vivienda": 0.07,
+        "ayuda": 0.03,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "20717",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE MUZO · 10 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T20717",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE MUZO",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.83,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "21871",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE SORA · 30 días. Licencia urbanística de acuerdo con la modalidad solicitada que se obtiene en 30 Día(s) · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T21871",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE SORA",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.82,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "27111",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE TESALIA · 45 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T27111",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE TESALIA",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.84,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "89161",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE CARTAGENA DEL CHAIRA · 15 días · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T89161",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE CARTAGENA DEL CHAIRA",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.82,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "58646",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE CHIQUINQUIRA · 5 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T58646",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE CHIQUINQUIRA",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.84,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "34627",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE SUCRE - SUCRE · 45 días. El tiempo de obtención de esta licencia urbanística esta sujeto a la radiación de todos los documentos exigidos. · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T34627",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE SUCRE - SUCRE",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.81,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "24823",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE JARDIN · 45 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T24823",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE JARDIN",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.81,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "8649",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDÍA DE QUIMBAYA · 45 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T8649",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDÍA DE QUIMBAYA",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.82,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "56460",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDIA DE CAJIBIO · 45 días · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T56460",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDIA DE CAJIBIO",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.82,
+        "ayuda": 0.02,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "34914",
+      "title": "Licencia urbanística",
+      "meta": "ALCALDÍA DE PUERTO TEJADA · 30 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T34914",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Licencia urbanística",
+        "entidad": "ALCALDÍA DE PUERTO TEJADA",
+        "proposito": "Obtener la autorización previa para adelantar obras de urbanización y parcelación de predios; de construcción  en sus modalidades de obra nueva, ampliación, adecuación, modificación, restauración, reforzamiento estructural, demolición, reconstrucción y cerramiento; y de subdivisión en sus modalidades rural, urbana y reloteo.",
+        "resultado": "Licencia urbanística de acuerdo con el tipo y modalidad solicitada."
+      },
+      "answers": {
+        "vivienda": 0.82,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "574",
+      "title": "Registro de marca de productos y servicios y lema comercial",
+      "meta": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO · 6 meses. Dependiendo de si la decisión de primera instancia es objeto de apelación o no, el tiempo de obtención puede variar entre 12 y 18 meses · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T574",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Registro de marca de productos y servicios y lema comercial",
+        "entidad": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
+        "proposito": "Registro de cualquier signo que sea apto para distinguir productos o servicios en el mercado (marca), o cualquier signo que sirva para distinguir el origen o cualquier otra característica común de productos o servicios pertenecientes a empresas diferentes y que lo utilicen bajo el control de un titular (marcas colectivas), o cualquier signo destinado a ser aplicado a productos o servicios cuya calidad u otras características han sido certificadas por el titular de la marca (marca de certificación) y aquella palabra, frase o leyenda utilizada como complemento de una marca (lema). Lo anterior, para que sea concedido el uso exclusivo por diez años, y el derecho de actuar contra terceros que la utilicen sin consentimiento.",
+        "resultado": "Registro de marca de productos y servicios y lema comercial"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "577",
+      "title": "Cancelación de un registro de marca, lema comercial o de autorización de uso de denominación de origen",
+      "meta": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO · 8 meses. Si la decisión de primera instancia es objeto de apelación o no, el tiempo de obtención puede variar entre 8 y 14 meses. · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T577",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Cancelación de un registro de marca, lema comercial o de autorización de uso de denominación de origen",
+        "entidad": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
+        "proposito": "Radicación de solicitud de cancelación, por no uso, por pérdida de fuerza distintiva o por notoriedad de una marca o lema comercial registrado o radicación de la solicitud de cancelación de la autorización de uso de una denominación de origen, de acuerdo con las normas vigentes. \n\n1. Cancelación de un registro de marca o lema comercial cuando sin motivo justificado no ha sido utilizado dentro del mercado de la Comunidad Andina por su titular o por otra persona autorizada para ello, durante los tres años consecutivos precedentes a la presentación de la acción de cancelación (falta de uso). \n\n2. Cancelación de un registro de marca o lema comercial si existe un registro que ha sido concedido desconociendo la existencia previa de un signo notoriamente conocido en la Comunidad Andina, con el cual resulta confundible  (notoriedad).\n\n3. Cancelación de un registro de marca o lema comercial cuando se ha convertido en una expresión genérica o de uso común para los productos o servicios que ella",
+        "resultado": "Cancelación de un registro de marca, lema comercial o de autorización de uso de denominación de origen"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.01
+      }
+    },
+    {
+      "id": "46712",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE PUERTO BERRIO · 8 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T46712",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE PUERTO BERRIO",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "31404",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE ZARZAL · 15 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T31404",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE ZARZAL",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "619",
+      "title": "Renovación del registro de marca, lema comercial o de la autorización de uso de denominación de origen",
+      "meta": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO · 1 días. En caso que se presente algún inconveniente en la radicación, se le asigna un examinador a la solicitud con el fin de realizar el estudio formal, caso en el cual el resultado podrá obtenerse 7 días después. Sin embargo, si procede requerir al solicitante, la renovación deberá materializarse 1 mes y 7 días después · En línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T619",
+      "facts": {
+        "en_linea": "TOTALMENTE"
+      },
+      "state": {
+        "tramite": "Renovación del registro de marca, lema comercial o de la autorización de uso de denominación de origen",
+        "entidad": "SUPERINTENDENCIA DE INDUSTRIA Y COMERCIO",
+        "proposito": "Radicación de solicitud para renovar el registro de marca o lema comercial y/o autorización del uso de la denominación de origen, cuando se ha cumplido con su término de vigencia",
+        "resultado": "Renovación de la marca, lema comercial y autorización de uso de denominación de origen"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "18759",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE GUADALUPE - HUILA · Inmediata · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T18759",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE GUADALUPE - HUILA",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "23301",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE GOMEZ PLATA · 1 días. Para la vigencia 2026, el valor a consignar es de $11.200 $COP que se consignan en la la taquilla de la Secretaria de Hacienda del Municipio o entidades bancarias descritas. Tarifa aplicada por derechos del registro.\nEl solicitante debe estar inscrito previamente ente el ICA y tener su Registro Sanitario de Predio Pecuario, e ingresar a registrar la marca en el link https://sinigan.ica.gov.co/Inicio.aspx?ReturnUrl=%2f · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T23301",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE GOMEZ PLATA",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "86697",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE TANGUA · 7 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T86697",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE TANGUA",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "89443",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE JERUSALEN · 15 días · Parte en línea",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T89443",
+      "facts": {
+        "en_linea": "PARCIALMENTE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE JERUSALEN",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.03,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "29224",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDIA DE SAN RAFAEL · 1 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T29224",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDIA DE SAN RAFAEL",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "77535",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDÍA DE CONCORDIA - ANTIOQUIA · 5 días · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T77535",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDÍA DE CONCORDIA - ANTIOQUIA",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.02,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    },
+    {
+      "id": "19297",
+      "title": "Registro de marcas de ganado",
+      "meta": "ALCALDÍA DE HERVEO · Inmediata · Presencial",
+      "url": "https://www.gov.co/ficha-tramites-y-servicios/T19297",
+      "facts": {
+        "en_linea": "NO_DISPONIBLE"
+      },
+      "state": {
+        "tramite": "Registro de marcas de ganado",
+        "entidad": "ALCALDÍA DE HERVEO",
+        "proposito": "Obtener el registro de los hierros que permiten identificar y marcar en forma permanente los animales de las especies bovinas, bufalinas y sus derivados.",
+        "resultado": "Certificado de registro de marca de ganado"
+      },
+      "answers": {
+        "vivienda": 0.01,
+        "ayuda": 0.02,
+        "documento": 0.02
+      }
+    }
+  ]
+}

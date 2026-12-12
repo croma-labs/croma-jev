@@ -1,0 +1,1907 @@
+{
+  "fetched_at": "2026-12-12T00:50:15.369Z",
+  "judged_at": "2026-12-12T00:50:17.620Z",
+  "model": "jev-1.14.0",
+  "items": [
+    {
+      "id": "120040",
+      "title": "Especialización en Psicología Organizacional",
+      "meta": "CORPORACION UNIVERSIDAD PILOTO DE COLOMBIA · Especialización universitaria · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Psicología Organizacional",
+        "titulo": "Especialista en Psicología Organizacional",
+        "campo": "Psicología"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.21
+      }
+    },
+    {
+      "id": "101398",
+      "title": "MAESTRIA EN GERENCIA DE LA INNOVACION EMPRESARIAL",
+      "meta": "UNIVERSIDAD EXTERNADO DE COLOMBIA · Maestría · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN GERENCIA DE LA INNOVACION EMPRESARIAL",
+        "titulo": "MAGISTER EN GERENCIA DE LA INNOVACIÓN EMPRESARIAL",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.14,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "102401",
+      "title": "MAESTRIA EN COMUNICACIÓN POLÍTICA",
+      "meta": "UNIVERSIDAD EXTERNADO DE COLOMBIA · Maestría · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN COMUNICACIÓN POLÍTICA",
+        "titulo": "MAGISTER EN COMUNICACIÓN POLITICA",
+        "campo": "Periodismo, comunicación y reportajes"
+      },
+      "answers": {
+        "digital": 0.17,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "106239",
+      "title": "TECNOLOGÍA EN GESTIÓN Y PRODUCCIÓN HORTÍCOLA",
+      "meta": "UNIVERSIDAD MILITAR-NUEVA GRANADA · Tecnológico · Presencial · Cajicá",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNOLOGÍA EN GESTIÓN Y PRODUCCIÓN HORTÍCOLA",
+        "titulo": "TECNÓLOGO EN GESTIÓN Y PRODUCCIÓN HORTÍCOLA",
+        "campo": "Horticultura (Técnicas de huertas, invernaderos, viveros y jardines)"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "188",
+      "title": "ENFERMERIA",
+      "meta": "UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC · Universitario · Presencial · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ENFERMERIA",
+        "titulo": "ENFERMERA(O)",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.98
+      }
+    },
+    {
+      "id": "378",
+      "title": "ESPECIALIZACION EN NEUROCIRUGIA",
+      "meta": "UNIVERSIDAD MILITAR-NUEVA GRANADA · Especialización médico quirúrgica · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización médico quirúrgica",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN NEUROCIRUGIA",
+        "titulo": "ESPECIALISTA EN NEUROCIRUGIA",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.94
+      }
+    },
+    {
+      "id": "52416",
+      "title": "ENFERMERIA",
+      "meta": "UNIVERSIDAD AUTONOMA DE BUCARAMANGA-UNAB- · Universitario · Presencial · Bucaramanga",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ENFERMERIA",
+        "titulo": "ENFERMERO",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.98
+      }
+    },
+    {
+      "id": "8470",
+      "title": "TERAPIA OCUPACIONAL",
+      "meta": "UNIVERSIDAD MARIANA · Universitario · Presencial · Pasto",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TERAPIA OCUPACIONAL",
+        "titulo": "TERAPEUTA OCUPACIONAL",
+        "campo": "Fisioterapia, Fonoaudiología, Terapia ocupacional, Nutrición y afines"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.97
+      }
+    },
+    {
+      "id": "9304",
+      "title": "MAESTRIA EN ASUNTOS INTERNACIONALES",
+      "meta": "UNIVERSIDAD EXTERNADO DE COLOMBIA · Maestría · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN ASUNTOS INTERNACIONALES",
+        "titulo": "MAGISTER EN ASUNTOS INTERNACIONALES",
+        "campo": "Ciencias políticas y educación cívica"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "218",
+      "title": "INGENIERIA GEOLOGICA",
+      "meta": "UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC · Universitario · Presencial · Sogamoso",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "INGENIERIA GEOLOGICA",
+        "titulo": "INGENIERO GEOLOGO",
+        "campo": "Ingeniería y profesiones afines no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "615",
+      "title": "ESPECIALIZACION EN MEDICINA FAMILIAR",
+      "meta": "UNIVERSIDAD DEL VALLE · Especialización médico quirúrgica · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización médico quirúrgica",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN MEDICINA FAMILIAR",
+        "titulo": "ESPECIALISTA EN MEDICINA FAMILIAR",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.97
+      }
+    },
+    {
+      "id": "120022",
+      "title": "MAESTRIA EN CONTROL DE ENFERMEDADES INFECCIOSAS",
+      "meta": "UNIVERSIDAD DE SAN BUENAVENTURA · Maestría · Presencial · Cartagena de Indias",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN CONTROL DE ENFERMEDADES INFECCIOSAS",
+        "titulo": "MAGISTER EN CONTROL DE ENFERMEDADES INFECCIOSAS",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a salud y bienestar"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.37
+      }
+    },
+    {
+      "id": "120029",
+      "title": "MAESTRÍA EN PATOLOGÍA DEL HABLA Y EL LENGUAJE",
+      "meta": "UNIVERSIDAD DE SAN BUENAVENTURA · Maestría · Presencial · Cartagena de Indias",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRÍA EN PATOLOGÍA DEL HABLA Y EL LENGUAJE",
+        "titulo": "MAGISTER EN PATOLOGÍA DEL HABLA Y EL LENGUAJE",
+        "campo": "Salud no clasificada en otra parte"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.92
+      }
+    },
+    {
+      "id": "1991",
+      "title": "ADMINISTRACION DE EMPRESAS",
+      "meta": "UNIVERSIDAD ICESI · Universitario · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ADMINISTRACION DE EMPRESAS",
+        "titulo": "ADMINISTRADOR DE EMPRESAS",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.06,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "101877",
+      "title": "ADMINISTRACION FINANCIERA",
+      "meta": "UNIVERSIDAD DE LA AMAZONIA · Universitario · A distancia · Florencia",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "A distancia"
+      },
+      "state": {
+        "programa": "ADMINISTRACION FINANCIERA",
+        "titulo": "ADMINISTRADOR FINANCIERO",
+        "campo": "Gestión financiera, administración bancaria y seguros"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "111685",
+      "title": "ESPECIALIZACION EN DERMATOLOGIA",
+      "meta": "UNIVERSIDAD DEL VALLE · Especialización médico quirúrgica · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización médico quirúrgica",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN DERMATOLOGIA",
+        "titulo": "ESPECIALISTA EN DERMATOLOGIA",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.96
+      }
+    },
+    {
+      "id": "120027",
+      "title": "ESPECIALIZACIÓN EN GERENCIA DE PROYECTOS DE TECNOLOGÍAS DE LA INFORMACIÓN",
+      "meta": "CORPORACION UNIVERSITARIA DEL HUILA-CORHUILA- · Especialización universitaria · Virtual · Neiva",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN GERENCIA DE PROYECTOS DE TECNOLOGÍAS DE LA INFORMACIÓN",
+        "titulo": "ESPECIALISTA EN GERENCIA DE PROYECTOS DE TECNOLOGÍAS DE LA INFORMACIÓN",
+        "campo": "Tecnologías de la información y la comunicación (TIC) no clasificada en otra parte"
+      },
+      "answers": {
+        "digital": 0.74,
+        "cuidado": 0.02
+      }
+    },
+    {
+      "id": "120032",
+      "title": "Doctorado en Educación Matemática",
+      "meta": "UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC · Doctorado · Híbrida (Presencial-Virtual) · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Doctorado",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "Doctorado en Educación Matemática",
+        "titulo": "Doctor en Educación Matemática; Doctora en Educación Matemática; Doctore en Educación Matemática",
+        "campo": "Formación para docentes con asignatura de especialización"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.07
+      }
+    },
+    {
+      "id": "19099",
+      "title": "MAESTRIA EN INGENIERIA",
+      "meta": "UNIVERSIDAD DEL VALLE · Maestría · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN INGENIERIA",
+        "titulo": "MAGISTER EN INGENIERIA",
+        "campo": "Ingeniería y profesiones afines no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.28,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "608",
+      "title": "ESPECIALIZACION EN OFTALMOLOGIA",
+      "meta": "UNIVERSIDAD DEL VALLE · Especialización médico quirúrgica · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización médico quirúrgica",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN OFTALMOLOGIA",
+        "titulo": "ESPECIALISTA EN OFTALMOLOGIA",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.96
+      }
+    },
+    {
+      "id": "610",
+      "title": "ESPECIALIZACION EN OTORRINOLARINGOLOGIA",
+      "meta": "UNIVERSIDAD DEL VALLE · Especialización médico quirúrgica · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización médico quirúrgica",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN OTORRINOLARINGOLOGIA",
+        "titulo": "ESPECIALISTA EN OTORRINOLARINGOLOGIA",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.96
+      }
+    },
+    {
+      "id": "672",
+      "title": "MAESTRIA EN CIENCIAS- FISICA",
+      "meta": "UNIVERSIDAD DEL VALLE · Maestría · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN CIENCIAS- FISICA",
+        "titulo": "MAGISTER EN CIENCIAS-FISICA",
+        "campo": "Física"
+      },
+      "answers": {
+        "digital": 0.08,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "120017",
+      "title": "Tecnología en Banca, Finanzas y Seguros",
+      "meta": "UNIVERSIDAD AUTONOMA DE MANIZALES · Tecnológico · Virtual · Manizales",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Tecnología en Banca, Finanzas y Seguros",
+        "titulo": "Tecnólogo en Banca, Finanzas y Seguros",
+        "campo": "Gestión financiera, administración bancaria y seguros"
+      },
+      "answers": {
+        "digital": 0.21,
+        "cuidado": 0.05
+      }
+    },
+    {
+      "id": "120018",
+      "title": "Tecnología en Banca, Finanzas y Seguros",
+      "meta": "UNIVERSIDAD AUTONOMA DE MANIZALES · Tecnológico · Híbrida (Presencial-Virtual) · Manizales",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "Tecnología en Banca, Finanzas y Seguros",
+        "titulo": "Tecnólogo en Banca, Finanzas y Seguros",
+        "campo": "Gestión financiera, administración bancaria y seguros"
+      },
+      "answers": {
+        "digital": 0.22,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "120026",
+      "title": "ESPECIALIZACIÓN EN SEGURIDAD Y SALUD EN EL TRABAJO",
+      "meta": "UNIVERSIDAD DEL VALLE · Especialización universitaria · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN SEGURIDAD Y SALUD EN EL TRABAJO",
+        "titulo": "ESPECIALISTA EN SEGURIDAD Y SALUD EN EL TRABAJO",
+        "campo": "Salud no clasificada en otra parte"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.21
+      }
+    },
+    {
+      "id": "120028",
+      "title": "Medicina Veterinaria",
+      "meta": "UNIDAD CENTRAL DEL VALLE DEL CAUCA · Universitario · Presencial · Tuluá",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Medicina Veterinaria",
+        "titulo": "Médico(a) Veterinario(a)",
+        "campo": "Veterinaria"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "120033",
+      "title": "Tecnología en Producción Audiovisual Digital",
+      "meta": "UNIVERSIDAD ECCI · Tecnológico · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Tecnología en Producción Audiovisual Digital",
+        "titulo": "Tecnólogo en Producción Audiovisual Digital",
+        "campo": "Técnicas audiovisuales y producción para medios de comunicación"
+      },
+      "answers": {
+        "digital": 0.48,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "4196",
+      "title": "ESPECIALIZACION EN GERENCIA DE MERCADEO ESTRATEGICO",
+      "meta": "UNIVERSIDAD SURCOLOMBIANA · Especialización universitaria · Presencial · Neiva",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN GERENCIA DE MERCADEO ESTRATEGICO",
+        "titulo": "ESPECIALISTA EN GERENCIA DE MERCADEO ESTRATEGICO",
+        "campo": "Mercadotecnia y publicidad"
+      },
+      "answers": {
+        "digital": 0.1,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "52478",
+      "title": "ADMINISTRACIÓN DE EMPRESAS",
+      "meta": "UNIVERSIDAD SANTO TOMAS · Universitario · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ADMINISTRACIÓN DE EMPRESAS",
+        "titulo": "PROFESIONAL EN ADMINISTRACIÓN DE EMPRESAS",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "120004",
+      "title": "Psicología",
+      "meta": "CORPORACION UNIVERSITARIA COMFACAUCA - UNICOMFACAUCA · Universitario · Presencial · Popayán",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Psicología",
+        "titulo": "Psicólogo (a)",
+        "campo": "Psicología"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.89
+      }
+    },
+    {
+      "id": "120030",
+      "title": "Especialización en Analítica de Datos e Inteligencia de Negocios",
+      "meta": "FUNDACION UNIVERSITARIA SAN MARTIN · Especialización universitaria · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Especialización en Analítica de Datos e Inteligencia de Negocios",
+        "titulo": "Especialista en Analítica de Datos e Inteligencia de Negocios",
+        "campo": "Mercadotecnia y publicidad"
+      },
+      "answers": {
+        "digital": 0.76,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "120031",
+      "title": "Especialización en Analítica de Datos e Inteligencia de Negocios",
+      "meta": "FUNDACION UNIVERSITARIA SAN MARTIN · Especialización universitaria · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Analítica de Datos e Inteligencia de Negocios",
+        "titulo": "Especialista en Analítica de Datos e Inteligencia de Negocios",
+        "campo": "Mercadotecnia y publicidad"
+      },
+      "answers": {
+        "digital": 0.76,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "107938",
+      "title": "INGENIERIA AMBIENTAL",
+      "meta": "UNIVERSIDAD ECCI · Universitario · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "INGENIERIA AMBIENTAL",
+        "titulo": "INGENIERO AMBIENTAL",
+        "campo": "Tecnología de protección del medio ambiente"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "119898",
+      "title": "DERECHO",
+      "meta": "UNIVERSIDAD METROPOLITANA · Universitario · Presencial · Barranquilla",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "DERECHO",
+        "titulo": "ABOGADO (A)",
+        "campo": "Derecho"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.06
+      }
+    },
+    {
+      "id": "109308",
+      "title": "ESPECIALIZACIÓN EN GESTIÓN ESTRATÉGICA DE LA INNOVACIÓN",
+      "meta": "INSTITUCION UNIVERSITARIA DE ENVIGADO · Especialización universitaria · Híbrida (Presencial-Virtual) · Envigado",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN GESTIÓN ESTRATÉGICA DE LA INNOVACIÓN",
+        "titulo": "ESPECIALISTA EN GESTIÓN ESTRATÉGICA DE LA INNOVACIÓN",
+        "campo": "Tecnologías de la información y la comunicación (TIC) no clasificada en otra parte"
+      },
+      "answers": {
+        "digital": 0.41,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "117109",
+      "title": "Especialización en Auditoría Integral y Revisoría Fiscal",
+      "meta": "CORPORACION UNIVERSITARIA MINUTO DE DIOS -UNIMINUTO- · Especialización universitaria · Presencial-Virtual · Neiva",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial-Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Auditoría Integral y Revisoría Fiscal",
+        "titulo": "Especialista en Auditoría Integral y Revisoría Fiscal",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119873",
+      "title": "Especialización en Auditoría Integral y Revisoría Fiscal",
+      "meta": "CORPORACION UNIVERSITARIA MINUTO DE DIOS -UNIMINUTO- · Especialización universitaria · Híbrida (Presencial-Virtual) · Garzón",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "Especialización en Auditoría Integral y Revisoría Fiscal",
+        "titulo": "Especialista en Auditoría Integral y Revisoría Fiscal",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119877",
+      "title": "Especialización en Música para Medios Audiovisuales",
+      "meta": "CORPORACION UNIFICADA NACIONAL DE EDUCACION SUPERIOR-CUN- · Especialización universitaria · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Música para Medios Audiovisuales",
+        "titulo": "Especialista en Música para Medios Audiovisuales",
+        "campo": "Técnicas audiovisuales y producción para medios de comunicación"
+      },
+      "answers": {
+        "digital": 0.25,
+        "cuidado": 0.02
+      }
+    },
+    {
+      "id": "120019",
+      "title": "Tecnología en Producción de Contenidos Interactivos",
+      "meta": "UNIVERSIDAD SANTO TOMAS · Tecnológico · Virtual · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Tecnología en Producción de Contenidos Interactivos",
+        "titulo": "Tecnólogo/a en Producción de Contenidos Interactivos",
+        "campo": "Técnicas audiovisuales y producción para medios de comunicación"
+      },
+      "answers": {
+        "digital": 0.65,
+        "cuidado": 0.02
+      }
+    },
+    {
+      "id": "119943",
+      "title": "ESPECIALIZACIÓN EN COMPLIANCE",
+      "meta": "UNIVERSIDAD MILITAR-NUEVA GRANADA · Especialización universitaria · Híbrida (Presencial-Virtual) · Cajicá",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN COMPLIANCE",
+        "titulo": "ESPECIALISTA EN COMPLIANCE",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119944",
+      "title": "ESPECIALIZACIÓN EN ELECTROFISIOLOGÍA CARDÍACA",
+      "meta": "UNIVERSIDAD MILITAR-NUEVA GRANADA · Especialización médico quirúrgica · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización médico quirúrgica",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN ELECTROFISIOLOGÍA CARDÍACA",
+        "titulo": "ESPECIALISTA EN ELECTROFISIOLOGÍA CARDÍACA",
+        "campo": "Medicina"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.92
+      }
+    },
+    {
+      "id": "120021",
+      "title": "Tecnología en Producción de Contenidos Digitales",
+      "meta": "UNIVERSIDAD DEL MAGDALENA - UNIMAGDALENA · Tecnológico · Híbrida (A distancia-Virtual) · Santa Marta",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Híbrida (A distancia-Virtual)"
+      },
+      "state": {
+        "programa": "Tecnología en Producción de Contenidos Digitales",
+        "titulo": "Tecnólogo(a) en Producción de Contenidos Digitales",
+        "campo": "Técnicas audiovisuales y producción para medios de comunicación"
+      },
+      "answers": {
+        "digital": 0.36,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "4400",
+      "title": "CONSTRUCCION EN ARQUITECTURA E INGENIERIA",
+      "meta": "UNIVERSIDAD SANTO TOMAS · Universitario · A distancia · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "A distancia"
+      },
+      "state": {
+        "programa": "CONSTRUCCION EN ARQUITECTURA E INGENIERIA",
+        "titulo": "CONSTRUCTOR EN ARQUITECTURA E INGENIERIA",
+        "campo": "Construcción e ingeniería civil"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119939",
+      "title": "Tecnología en Desarrollo y Análisis de Software",
+      "meta": "FUNDACION DE EDUCACION SUPERIOR ALBERTO MERANI · Tecnológico · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Tecnología en Desarrollo y Análisis de Software",
+        "titulo": "Tecnólogo/a en Desarrollo y Análisis de Software",
+        "campo": "Desarrollo y análisis de software y aplicaciones"
+      },
+      "answers": {
+        "digital": 0.98,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119940",
+      "title": "Tecnología en Desarrollo y Análisis de Software",
+      "meta": "FUNDACION DE EDUCACION SUPERIOR ALBERTO MERANI · Tecnológico · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Tecnología en Desarrollo y Análisis de Software",
+        "titulo": "Tecnólogo/a en Desarrollo y Análisis de Software",
+        "campo": "Desarrollo y análisis de software y aplicaciones"
+      },
+      "answers": {
+        "digital": 0.98,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119941",
+      "title": "Ingeniería de Software",
+      "meta": "FUNDACION DE EDUCACION SUPERIOR ALBERTO MERANI · Universitario · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Ingeniería de Software",
+        "titulo": "Ingeniero /a de Software",
+        "campo": "Desarrollo y análisis de software y aplicaciones"
+      },
+      "answers": {
+        "digital": 0.98,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119942",
+      "title": "Ingeniería de Software",
+      "meta": "FUNDACION DE EDUCACION SUPERIOR ALBERTO MERANI · Universitario · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Ingeniería de Software",
+        "titulo": "Ingeniero /a de Software",
+        "campo": "Desarrollo y análisis de software y aplicaciones"
+      },
+      "answers": {
+        "digital": 0.98,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "117837",
+      "title": "Tecnología en Gestión Comunitaria",
+      "meta": "INSTITUTO SUPERIOR DE EDUCACION RURAL-ISER- · Tecnológico · A distancia · Tibú",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "A distancia"
+      },
+      "state": {
+        "programa": "Tecnología en Gestión Comunitaria",
+        "titulo": "Tecnólogo en Gestión Comunitaria",
+        "campo": "Ciencias sociales y del comportamiento no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.07,
+        "cuidado": 0.22
+      }
+    },
+    {
+      "id": "118002",
+      "title": "TECNOLOGIA EN MECANIZACION PARA LA AGRICULTURA INTELIGENTE",
+      "meta": "SERVICIO NACIONAL DE APRENDIZAJE-SENA- · Tecnológico · Presencial · Granada",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNOLOGIA EN MECANIZACION PARA LA AGRICULTURA INTELIGENTE",
+        "titulo": "TECNOLOGO EN MECANIZACION PARA LA AGRICULTURA INTELIGENTE",
+        "campo": "Producción agrícola y ganadera"
+      },
+      "answers": {
+        "digital": 0.18,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "118272",
+      "title": "TECNOLOGIA EN PROCESAMIENTO Y CONSERVACION DE ALIMENTOS",
+      "meta": "SERVICIO NACIONAL DE APRENDIZAJE-SENA- · Tecnológico · Presencial · Cartagena de Indias",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNOLOGIA EN PROCESAMIENTO Y CONSERVACION DE ALIMENTOS",
+        "titulo": "TECNOLOGO EN PROCESAMIENTO Y CONSERVACION DE ALIMENTOS",
+        "campo": "Procesamiento de alimentos"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "108899",
+      "title": "GESTIÓN CULTURAL Y DE INDUSTRIAS CREATIVAS",
+      "meta": "UNIVERSIDAD DEL MAGDALENA - UNIMAGDALENA · Universitario · Híbrida (A distancia-Virtual) · Santa Marta",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Híbrida (A distancia-Virtual)"
+      },
+      "state": {
+        "programa": "GESTIÓN CULTURAL Y DE INDUSTRIAS CREATIVAS",
+        "titulo": "PROFESIONAL EN GESTIÓN CULTURAL Y DE INDUSTRIAS CREATIVAS",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.1,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "120006",
+      "title": "MAESTRÍA EN GESTIÓN DE CONFLICTOS Y CONSTRUCCIÓN DE PAZ",
+      "meta": "UNIVERSIDAD DEL VALLE · Maestría · Presencial · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRÍA EN GESTIÓN DE CONFLICTOS Y CONSTRUCCIÓN DE PAZ",
+        "titulo": "MAGÍSTER EN GESTIÓN DE CONFLICTOS Y CONSTRUCCIÓN DE PAZ",
+        "campo": "Ciencias sociales y del comportamiento no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.09
+      }
+    },
+    {
+      "id": "120005",
+      "title": "ESPECIALIZACION EN PLANEACION Y GESTION DEL DESARROLLO TERRITORIAL",
+      "meta": "UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC · Especialización universitaria · Virtual · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN PLANEACION Y GESTION DEL DESARROLLO TERRITORIAL",
+        "titulo": "ESPECIALISTA EN PLANEACION Y GESTION DEL DESARROLLO TERRITORIAL",
+        "campo": "Economía"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "4543",
+      "title": "ESPECIALIZACION EN PLANEACION Y GESTION DEL DESARROLLO TERRITORIAL",
+      "meta": "UNIVERSIDAD PEDAGOGICA Y TECNOLOGICA DE COLOMBIA - UPTC · Especialización universitaria · Presencial · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN PLANEACION Y GESTION DEL DESARROLLO TERRITORIAL",
+        "titulo": "ESPECIALISTA EN PLANEACION Y GESTION DEL DESARROLLO TERRITORIAL",
+        "campo": "Economía"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "120008",
+      "title": "Especialización en Experiencias Digitales Asistidas por Inteligencia Artificial",
+      "meta": "UNIVERSIDAD SANTO TOMAS · Especialización universitaria · Virtual · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Experiencias Digitales Asistidas por Inteligencia Artificial",
+        "titulo": "Especialista en Experiencias Digitales Asistidas por Inteligencia Artificial",
+        "campo": "Técnicas audiovisuales y producción para medios de comunicación"
+      },
+      "answers": {
+        "digital": 0.83,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "120016",
+      "title": "Tecnología en Mecatrónica Industrial",
+      "meta": "UNIVERSIDAD DISTRITAL-FRANCISCO JOSE DE CALDAS · Tecnológico · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Tecnología en Mecatrónica Industrial",
+        "titulo": "Tecnólogo en Mecatrónica Industrial",
+        "campo": "Electrónica y automatización"
+      },
+      "answers": {
+        "digital": 0.49,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119926",
+      "title": "Especialización en Procesos de Intervención Social",
+      "meta": "INSTITUCION UNIVERSITARIA DE EL ESPINAL - UNIESPINAL · Especialización universitaria · Híbrida (Presencial-Virtual) · Espinal",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "Especialización en Procesos de Intervención Social",
+        "titulo": "Especialista en Procesos de Intervención Social",
+        "campo": "Ciencias sociales y del comportamiento no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.5
+      }
+    },
+    {
+      "id": "120020",
+      "title": "Tecnología en Agricultura de Precisión con Internet de las Cosas IoT",
+      "meta": "UNIVERSIDAD SANTO TOMAS · Tecnológico · Híbrida (Presencial-Virtual) · Tunja",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Híbrida (Presencial-Virtual)"
+      },
+      "state": {
+        "programa": "Tecnología en Agricultura de Precisión con Internet de las Cosas IoT",
+        "titulo": "Tecnólogo/a en Agricultura de Precisión con Internet de las Cosas IoT",
+        "campo": "Producción agrícola y ganadera"
+      },
+      "answers": {
+        "digital": 0.65,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119910",
+      "title": "Maestría en Periodismo de Datos",
+      "meta": "POLITECNICO GRANCOLOMBIANO · Maestría · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Maestría en Periodismo de Datos",
+        "titulo": "Magister en Periodismo de Datos",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a ciencias sociales, periodismo e información"
+      },
+      "answers": {
+        "digital": 0.54,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119913",
+      "title": "Ingenieria Industrial",
+      "meta": "CORPORACION ESCUELA TECNOLOGICA DEL ORIENTE · Universitario · Virtual · Bucaramanga",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Ingenieria Industrial",
+        "titulo": "Ingeniero Industrial",
+        "campo": "Ingeniería y profesiones afines no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.11,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "119914",
+      "title": "Maestría en Transformación digital e innovación tecnológica",
+      "meta": "FUNDACION UNIVERSITARIA CATOLICA DEL NORTE · Maestría · Virtual · Santa Rosa de Osos",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Maestría en Transformación digital e innovación tecnológica",
+        "titulo": "Magister en transformación digital e innovación tecnológica",
+        "campo": "Tecnologías de la información y la comunicación (TIC) no clasificada en otra parte"
+      },
+      "answers": {
+        "digital": 0.93,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "12008",
+      "title": "NEGOCIOS INTERNACIONALES",
+      "meta": "UNIVERSIDAD DEL MAGDALENA - UNIMAGDALENA · Universitario · Presencial · Santa Marta",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "NEGOCIOS INTERNACIONALES",
+        "titulo": "PROFESIONAL EN NEGOCIOS INTERNACIONALES",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "101648",
+      "title": "INGENIERIA ELECTRONICA",
+      "meta": "INSTITUCION UNIVERSITARIA DE EL ESPINAL - UNIESPINAL · Universitario · Presencial · Espinal",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "INGENIERIA ELECTRONICA",
+        "titulo": "INGENIERO ELECTRONICO",
+        "campo": "Electrónica y automatización"
+      },
+      "answers": {
+        "digital": 0.74,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "101649",
+      "title": "TECNOLOGÍA EN AUTOMATIZACIÓN ELECTRÓNICA INDUSTRIAL",
+      "meta": "INSTITUCION UNIVERSITARIA DE EL ESPINAL - UNIESPINAL · Tecnológico · Presencial · Espinal",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNOLOGÍA EN AUTOMATIZACIÓN ELECTRÓNICA INDUSTRIAL",
+        "titulo": "TECNÓLOGO EN AUTOMATIZACIÓN ELECTRÓNICA INDUSTRIAL",
+        "campo": "Electrónica y automatización"
+      },
+      "answers": {
+        "digital": 0.52,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "101650",
+      "title": "TECNICA PROFESIONAL EN MANTENIMIENTO ELECTRONICO",
+      "meta": "INSTITUCION UNIVERSITARIA DE EL ESPINAL - UNIESPINAL · Formación técnica profesional · Presencial · Espinal",
+      "url": null,
+      "facts": {
+        "nivel": "Formación técnica profesional",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNICA PROFESIONAL EN MANTENIMIENTO ELECTRONICO",
+        "titulo": "TECNICO PROFESIONAL EN MANTENIMIENTO ELECTRONICO",
+        "campo": "Electrónica y automatización"
+      },
+      "answers": {
+        "digital": 0.51,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "120002",
+      "title": "Tecnologi´a en Radiologi´a e Ima´genes Diagno´sticas",
+      "meta": "SERVICIO NACIONAL DE APRENDIZAJE-SENA- · Tecnológico · Presencial · Medellín",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Tecnologi´a en Radiologi´a e Ima´genes Diagno´sticas",
+        "titulo": "Tecno´logo en Radiologi´a e Ima´genes Diagno´sticas",
+        "campo": "Tecnología de diagnóstico y tratamiento médico"
+      },
+      "answers": {
+        "digital": 0.07,
+        "cuidado": 0.59
+      }
+    },
+    {
+      "id": "120003",
+      "title": "Maestría en Epidemiología",
+      "meta": "FUNDACIÓN UNIVERSITARIA JUAN N. CORPAS · Maestría · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Maestría en Epidemiología",
+        "titulo": "Magíster en Epidemiología",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a salud y bienestar"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.14
+      }
+    },
+    {
+      "id": "16171",
+      "title": "MUSICA",
+      "meta": "FUNDACIÓN UNIVERSITARIA JUAN N. CORPAS · Universitario · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MUSICA",
+        "titulo": "MAESTRO EN MUSICA",
+        "campo": "Música y artes escénicas"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "52782",
+      "title": "TECNOLOGIA EN REGENCIA DE FARMACIA",
+      "meta": "UNIVERSIDAD DE SUCRE · Tecnológico · A distancia · Sincelejo",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "A distancia"
+      },
+      "state": {
+        "programa": "TECNOLOGIA EN REGENCIA DE FARMACIA",
+        "titulo": "TECNOLOGO EN REGENCIA DE FARMACIA",
+        "campo": "Bioquímica"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.33
+      }
+    },
+    {
+      "id": "101325",
+      "title": "ESPECIALIZACIÓN EN ORTODONCIA Y ORTOPEDIA DENTOFACIAL",
+      "meta": "FUNDACION UNIVERSITARIA CIEO - UNICIEO · Especialización universitaria · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN ORTODONCIA Y ORTOPEDIA DENTOFACIAL",
+        "titulo": "ESPECIALISTA EN ORTODONCIA Y ORTOPEDIA DENTOFACIAL",
+        "campo": "Odontología y estudios dentales"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.92
+      }
+    },
+    {
+      "id": "101617",
+      "title": "MAESTRIA EN BIOLOGIA",
+      "meta": "UNIVERSIDAD INDUSTRIAL DE SANTANDER · Maestría · Presencial · Bucaramanga",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN BIOLOGIA",
+        "titulo": "MAGISTER EN BIOLOGIA",
+        "campo": "Biología"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.05
+      }
+    },
+    {
+      "id": "101973",
+      "title": "INGENIERIA INDUSTRIAL",
+      "meta": "CORPORACION UNIVERSITARIA AMERICANA · Universitario · Presencial · Barranquilla",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "INGENIERIA INDUSTRIAL",
+        "titulo": "INGENIERO INDUSTRIAL",
+        "campo": "Ingeniería y profesiones afines no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.13,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "102207",
+      "title": "ESPECIALIZACION EN GERENCIA LOGISTICA",
+      "meta": "FUNDACION UNIVERSITARIA-CEIPA- · Especialización universitaria · Virtual · Sabaneta",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN GERENCIA LOGISTICA",
+        "titulo": "ESPECIALISTA EN GERENCIA LOGÍSTICA",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.07,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "102306",
+      "title": "ESPECIALIZACION EN GERENCIA LOGISTICA",
+      "meta": "FUNDACION UNIVERSITARIA-CEIPA- · Especialización universitaria · Presencial · Sabaneta",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN GERENCIA LOGISTICA",
+        "titulo": "ESPECIALISTA EN GERENCIA LOGÍSTICA",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.08,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "102460",
+      "title": "MAESTRIA EN CONFLICTO SOCIAL Y CONSTRUCCION DE PAZ",
+      "meta": "UNIVERSIDAD DE CARTAGENA · Maestría · Presencial · Cartagena de Indias",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRIA EN CONFLICTO SOCIAL Y CONSTRUCCION DE PAZ",
+        "titulo": "MAGISTER EN CONFLICTO SOCIAL Y CONSTRUCCION DE PAZ",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a ciencias sociales, periodismo e información"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.08
+      }
+    },
+    {
+      "id": "104680",
+      "title": "ESPECIALIZACION EN PSICOLOGIA DE LAS ORGANIZACIONES Y DEL TRABAJO",
+      "meta": "UNIVERSIDAD DE SAN BUENAVENTURA · Especialización universitaria · Presencial · Medellín",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ESPECIALIZACION EN PSICOLOGIA DE LAS ORGANIZACIONES Y DEL TRABAJO",
+        "titulo": "ESPECIALISTA EN PSICOLOGIA DE LAS ORGANIZACIONES Y DEL TRABAJO",
+        "campo": "Psicología"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.19
+      }
+    },
+    {
+      "id": "106469",
+      "title": "QUÍMICA FARMACÉUTICA",
+      "meta": "UNIVERSIDAD EL BOSQUE · Universitario · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "QUÍMICA FARMACÉUTICA",
+        "titulo": "Químico Farmacéutico",
+        "campo": "Química"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.16
+      }
+    },
+    {
+      "id": "106556",
+      "title": "ADMINISTRACIÓN AMBIENTAL Y SANITARIA",
+      "meta": "UNIVERSIDAD DE ANTIOQUIA · Universitario · Presencial · Medellín",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "ADMINISTRACIÓN AMBIENTAL Y SANITARIA",
+        "titulo": "ADMINISTRADOR AMBIENTAL Y SANITARIO",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a salud y bienestar"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.15
+      }
+    },
+    {
+      "id": "107621",
+      "title": "MAESTRÍA EN NEUROPSICOLOGÍA CLÍNICA",
+      "meta": "UNIVERSIDAD CES · Maestría · Presencial · Medellín",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRÍA EN NEUROPSICOLOGÍA CLÍNICA",
+        "titulo": "MAGÍSTER EN NEUROPSICOLOGÍA CLÍNICA",
+        "campo": "Ciencias sociales y del comportamiento no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.77
+      }
+    },
+    {
+      "id": "107996",
+      "title": "TRABAJO SOCIAL",
+      "meta": "FUNDACION UNIVERSITARIA CERVANTES SAN AGUSTIN - UNICERVANTES · Universitario · Presencial · Mocoa",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TRABAJO SOCIAL",
+        "titulo": "TRABAJADOR SOCIAL",
+        "campo": "Trabajo social"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.79
+      }
+    },
+    {
+      "id": "108070",
+      "title": "TECNOLOGIA EN ATENCIÓN PREHOSPITALARIA",
+      "meta": "CORPORACION UNIVERSITARIA ADVENTISTA - UNAC · Tecnológico · Presencial · Bucaramanga",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNOLOGIA EN ATENCIÓN PREHOSPITALARIA",
+        "titulo": "TECNOLOGO EN ATENCIÓN PREHOSPITALARIA",
+        "campo": "Salud no clasificada en otra parte"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.95
+      }
+    },
+    {
+      "id": "108089",
+      "title": "ESPECIALIZACIÓN EN DERECHOS HUMANOS",
+      "meta": "UNIVERSIDAD TECNOLOGICA DE BOLIVAR · Especialización universitaria · Virtual · Cartagena de Indias",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN DERECHOS HUMANOS",
+        "titulo": "ESPECIALISTA EN DERECHOS HUMANOS",
+        "campo": "Ciencias políticas y educación cívica"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.08
+      }
+    },
+    {
+      "id": "108132",
+      "title": "DERECHO",
+      "meta": "FUNDACION UNIVERSITARIA CERVANTES SAN AGUSTIN - UNICERVANTES · Universitario · Presencial · Mocoa",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "DERECHO",
+        "titulo": "Abogado (a)",
+        "campo": "Derecho"
+      },
+      "answers": {
+        "digital": 0.02,
+        "cuidado": 0.07
+      }
+    },
+    {
+      "id": "108366",
+      "title": "DOCTORADO EN COMUNICACIÓN",
+      "meta": "UNIVERSIDAD DE MEDELLIN · Doctorado · Presencial · Medellín",
+      "url": null,
+      "facts": {
+        "nivel": "Doctorado",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "DOCTORADO EN COMUNICACIÓN",
+        "titulo": "DOCTOR EN COMUNICACIÓN",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a ciencias sociales, periodismo e información"
+      },
+      "answers": {
+        "digital": 0.15,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "108396",
+      "title": "COMUNICACIÓN SOCIAL Y PERIODISMO",
+      "meta": "UNIVERSIDAD LA GRAN COLOMBIA · Universitario · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "COMUNICACIÓN SOCIAL Y PERIODISMO",
+        "titulo": "COMUNICADOR SOCIAL Y PERIODISTA",
+        "campo": "Periodismo, comunicación y reportajes"
+      },
+      "answers": {
+        "digital": 0.16,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "108417",
+      "title": "MAESTRÍA EN INNOVACIÓN",
+      "meta": "FUNDACION UNIVERSITARIA DEL AREA ANDINA · Maestría · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "MAESTRÍA EN INNOVACIÓN",
+        "titulo": "MAGÍSTER EN INNOVACIÓN",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a administración de empresas y derecho"
+      },
+      "answers": {
+        "digital": 0.18,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "108434",
+      "title": "INGENIERÍA EN LOGÍSTICA",
+      "meta": "INSTITUCIÓN UNIVERSITARIA PASCUAL BRAVO · Universitario · Presencial · Apartadó",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "INGENIERÍA EN LOGÍSTICA",
+        "titulo": "INGENIERO EN LOGÍSTICA",
+        "campo": "Ingeniería y profesiones afines no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.13,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "108757",
+      "title": "ESPECIALIZACIÓN EN INTELIGENCIA DE NEGOCIOS CON ÉNFASIS EN BIG DATA",
+      "meta": "UNIVERSIDAD AUTONOMA DE OCCIDENTE · Especialización universitaria · Virtual · Santiago de Cali",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN INTELIGENCIA DE NEGOCIOS CON ÉNFASIS EN BIG DATA",
+        "titulo": "ESPECIALISTA EN INTELIGENCIA DE NEGOCIOS CON ÉNFASIS EN BIG DATA",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.84,
+        "cuidado": 0.02
+      }
+    },
+    {
+      "id": "108843",
+      "title": "MAESTRÍA EN RELACIONES PÚBLICAS",
+      "meta": "UNIVERSIDAD DEL NORTE · Maestría · Presencial · Barranquilla",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "MAESTRÍA EN RELACIONES PÚBLICAS",
+        "titulo": "MAGÍSTER EN RELACIONES PÚBLICAS",
+        "campo": "Mercadotecnia y publicidad"
+      },
+      "answers": {
+        "digital": 0.08,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "109305",
+      "title": "MAESTRÍA EN BIOTECNOLOGÍA ALIMENTARIA",
+      "meta": "UNIVERSIDAD NACIONAL ABIERTA Y A DISTANCIA UNAD · Maestría · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Maestría",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "MAESTRÍA EN BIOTECNOLOGÍA ALIMENTARIA",
+        "titulo": "MAGISTER EN BIOTECNOLOGÍA ALIMENTARIA",
+        "campo": "Procesamiento de alimentos"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "109776",
+      "title": "CIENCIA POLITICA",
+      "meta": "UNIVERSIDAD DEL ATLANTICO · Universitario · Presencial · Puerto Colombia",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "CIENCIA POLITICA",
+        "titulo": "POLITOLOGO",
+        "campo": "Ciencias políticas y educación cívica"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "110427",
+      "title": "DOCTORADO EN CIENCIAS QUIMICAS",
+      "meta": "UNIVERSIDAD DEL ATLANTICO · Doctorado · Presencial · Puerto Colombia",
+      "url": null,
+      "facts": {
+        "nivel": "Doctorado",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "DOCTORADO EN CIENCIAS QUIMICAS",
+        "titulo": "DOCTOR EN CIENCIAS QUIMICAS",
+        "campo": "Bioquímica"
+      },
+      "answers": {
+        "digital": 0.03,
+        "cuidado": 0.04
+      }
+    },
+    {
+      "id": "115886",
+      "title": "ESPECIALIZACIÓN EN GERENCIA DE PROYECTOS EN INGENIERÍA",
+      "meta": "UNIVERSIDAD DE LA SALLE · Especialización universitaria · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "ESPECIALIZACIÓN EN GERENCIA DE PROYECTOS EN INGENIERÍA",
+        "titulo": "ESPECIALISTA EN GERENCIA DE PROYECTOS EN INGENIERÍA",
+        "campo": "Programas y certificaciones interdisciplinarios relativos a ingeniería, industria y construcción"
+      },
+      "answers": {
+        "digital": 0.1,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119799",
+      "title": "Especialización en Ciberseguridad",
+      "meta": "UNIVERSIDAD CATOLICA DE COLOMBIA · Especialización universitaria · Presencial · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Especialización en Ciberseguridad",
+        "titulo": "Especialista en Ciberseguridad",
+        "campo": "Diseño y administración de redes y bases de datos"
+      },
+      "answers": {
+        "digital": 0.97,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119800",
+      "title": "Especialización en Ciberseguridad",
+      "meta": "UNIVERSIDAD CATOLICA DE COLOMBIA · Especialización universitaria · Virtual · Bogotá, D.C.",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Ciberseguridad",
+        "titulo": "Especialista en Ciberseguridad",
+        "campo": "Diseño y administración de redes y bases de datos"
+      },
+      "answers": {
+        "digital": 0.97,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119827",
+      "title": "TECNOLOGÍA EN GESTIÓN DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+      "meta": "UNIVERSIDAD DEL CAUCA · Tecnológico · Presencial · Popayán",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "TECNOLOGÍA EN GESTIÓN DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+        "titulo": "TECNÓLOGO (A) EN GESTIÓN DE LA SEGURIDAD Y SALUD EN EL TRABAJO",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.14
+      }
+    },
+    {
+      "id": "119828",
+      "title": "Tecnología en Gestión del Territorio y Organizaciones",
+      "meta": "UNIVERSIDAD DEL CAUCA · Tecnológico · Presencial · Almaguer",
+      "url": null,
+      "facts": {
+        "nivel": "Tecnológico",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Tecnología en Gestión del Territorio y Organizaciones",
+        "titulo": "Tecnólogo (a) en Gestión del Territorio y Organizaciones",
+        "campo": "Ciencias sociales y del comportamiento no clasificadas en otra parte"
+      },
+      "answers": {
+        "digital": 0.12,
+        "cuidado": 0.08
+      }
+    },
+    {
+      "id": "119829",
+      "title": "Gestión Territorial y Economía Social y Solidaria",
+      "meta": "UNIVERSIDAD DEL CAUCA · Universitario · Presencial · Almaguer",
+      "url": null,
+      "facts": {
+        "nivel": "Universitario",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Gestión Territorial y Economía Social y Solidaria",
+        "titulo": "Profesional en Gestión Territorial y Economía Social y Solidaria",
+        "campo": "Economía"
+      },
+      "answers": {
+        "digital": 0.05,
+        "cuidado": 0.06
+      }
+    },
+    {
+      "id": "119949",
+      "title": "Especialización en Gerencia Comercial",
+      "meta": "CORPORACION UNIVERSITARIA AMERICANA · Especialización universitaria · Presencial · Barranquilla",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Presencial"
+      },
+      "state": {
+        "programa": "Especialización en Gerencia Comercial",
+        "titulo": "Especialista en Gerencia Comercial",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.03
+      }
+    },
+    {
+      "id": "119950",
+      "title": "Especialización en Gerencia Comercial",
+      "meta": "CORPORACION UNIVERSITARIA AMERICANA · Especialización universitaria · Virtual · Barranquilla",
+      "url": null,
+      "facts": {
+        "nivel": "Especialización universitaria",
+        "modalidad": "Virtual"
+      },
+      "state": {
+        "programa": "Especialización en Gerencia Comercial",
+        "titulo": "Especialista en Gerencia Comercial",
+        "campo": "Gestión y administración"
+      },
+      "answers": {
+        "digital": 0.04,
+        "cuidado": 0.04
+      }
+    }
+  ]
+}
