@@ -7,7 +7,7 @@ const geist = Geist({ variable: "--font-geist", subsets: ["latin"] });
 const victor = Victor_Mono({ variable: "--font-victor", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://jev.usecroma.com"),
+  metadataBase: new URL("https://typesafe.usecroma.com"),
   title: "Decisiones sobre datos públicos · Croma + TypeSafe AI",
   description:
     "Croma trae registros oficiales de Colombia, Jev de TypeSafe AI responde preguntas sobre cada uno y unas reglas a la vista deciden qué hacer.",

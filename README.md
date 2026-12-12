@@ -6,6 +6,8 @@
 
 **Una página que toma registros oficiales de Colombia, los lee uno por uno y decide qué hacer con cada uno. Cuando no está segura, se lo pasa a una persona.**
 
+Mírala funcionando en **[typesafe.usecroma.com](https://typesafe.usecroma.com)**.
+
 Es una plantilla abierta del GovTech Hackathon 2026. Trae un ejemplo para cada uno de los cuatro retos. Puedes copiarla, cambiar las preguntas y tener la tuya en minutos.
 
 ## La idea, sin tecnicismos
